@@ -77,5 +77,4 @@ flowchart TD
 | **12** | 11 | Quản lý cấp cao | **Ra quyết định (Cấp cao)** | Quản lý cấp cao thực hiện ký duyệt hoặc từ chối:<br>- **Phê duyệt:** Chuyển sang Bước 14.<br>- **Từ chối:** Chuyển sang Bước 13. | 13 / 14 | Hỗ trợ ký số tích hợp chứng thư số VNPT. |
 | **13** | 8 / 12 | Hệ thống | **Thông báo từ chối** | Hệ thống cập nhật trạng thái **"Từ chối"**, gửi thông báo kèm lý do từ chối đến người trình ký. | Kết thúc | Kết thúc quy trình (hồ sơ bị từ chối). |
 | **14** | 8 / 12 | Hệ thống & CBNV | **Cập nhật hoàn tất & Ban hành/Lưu trữ** | Hệ thống cập nhật trạng thái **"Đã được chấp thuận"**, ghi nhận lịch sử phê duyệt; CBNV/Văn thư thực hiện ban hành hoặc lưu trữ chính thức. | Kết thúc | Kết thúc quy trình (hồ sơ được thông qua). |
-| **—** | Xuyên suốt (1 $
-ightarrow$ 14) | Cán bộ nhân viên | **Theo dõi trạng thái trình ký** | Trong suốt quá trình xử lý, CBNV có thể tra cứu trực quan hồ sơ đang ở bước nào, ai đang giữ và xem toàn bộ lịch sử phản hồi. | — | Hoạt động giám sát xuyên suốt, không phải bước tuần tự. |
+| **—** | Xuyên suốt (1-->14) | Cán bộ nhân viên | **Theo dõi trạng thái trình ký** | Trong suốt quá trình xử lý, CBNV có thể tra cứu trực quan hồ sơ đang ở bước nào, ai đang giữ và xem toàn bộ lịch sử phản hồi. | — | Hoạt động giám sát xuyên suốt, không phải bước tuần tự. |
