@@ -1,11 +1,11 @@
-# Hệ thống Văn phòng Điện tử (E-Office) — Tài liệu Phân tích Nghiệp vụ (BA)
+# Hệ thống Văn phòng Điện tử (E-Office) - Tài liệu Phân tích Nghiệp vụ (BA)
 
 Bộ tài liệu phân tích nghiệp vụ (Business Analysis Documentation) phục vụ dự án chuyển đổi số quản lý tài liệu, quy trình trình ký và quản lý yêu cầu nội bộ cho **Công ty Bất động sản Hai Lúa Corp (HLC)**.
 
 ## Cấu trúc thư mục
 
 ```text
-e-office-ba-docs/
+HLC-Eoffice/
 ├── README.md                                           # Tổng quan dự án và hướng dẫn cấu trúc tài liệu
 ├── 01-business-analysis/                               # Phân tích bối cảnh, hiện trạng & kiến thức nghiệp vụ
 │   ├── 01-baccm-analysis.md                            # Khung phân tích cốt lõi BACCM (Bản cập nhật mới nhất)
