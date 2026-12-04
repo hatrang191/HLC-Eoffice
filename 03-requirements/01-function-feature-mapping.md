@@ -1,4 +1,4 @@
-# Bảng Ánh xạ Chức năng – Tính năng (Function–Feature Mapping)
+# Function–Feature Mapping
 
 Tài liệu tổng hợp cấu trúc phân hệ chức năng (Functions) và các tính năng chi tiết (Features) của hệ thống E-Office.
 
