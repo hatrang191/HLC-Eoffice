@@ -7,14 +7,22 @@ Tài liệu phân tích chi tiết 3 quy trình nghiệp vụ hiện trạng t�
 ### 1.1. Tổng quan luồng hoạt động
 - **Điểm bắt đầu:** Người khởi tạo soạn thảo văn bản.
 - **Điểm kết thúc:** Văn bản được lưu trữ sau khi hoàn tất phê duyệt.
-- **Luồng thực hiện:** Khởi tạo văn bản (Word) $ightarrow$ In bản cứng $ightarrow$ Kiểm soát sơ bộ $ightarrow$ Chuyển tham mưu các phòng ban liên quan (nếu có) $ightarrow$ Trình phê duyệt theo cấp thẩm quyền $ightarrow$ Ký tay/Đóng dấu $ightarrow$ Lưu trữ bản giấy.
+- **Luồng thực hiện:** Khởi tạo văn bản (Word) $
+ightarrow$ In bản cứng $
+ightarrow$ Kiểm soát sơ bộ $
+ightarrow$ Chuyển tham mưu các phòng ban liên quan (nếu có) $
+ightarrow$ Trình phê duyệt theo cấp thẩm quyền $
+ightarrow$ Ký tay/Đóng dấu $
+ightarrow$ Lưu trữ bản giấy.
 
 ### 1.2. Vai trò & Trách nhiệm (Actors)
 - **Người khởi tạo:** Soạn thảo nội dung văn bản trên Microsoft Word, in ấn và kẹp vào bìa trình ký để luân chuyển thủ công.
 - **Người kiểm soát:** Kiểm tra hình thức, nội dung văn bản trước khi trình duyệt (quy định người kiểm soát hiện chưa đồng nhất giữa các phòng ban).
 - **Các phòng ban tham mưu:** Xem xét và cho ý kiến chuyên môn khi nội dung văn bản liên quan đến chức năng của phòng khác (việc xác định phòng tham mưu hiện mang tính thủ công, không cố định).
 - **Trưởng/Phó phòng (TP/PP):** Phê duyệt các văn bản hành chính/nghiệp vụ không liên quan đến tài chính.
-- **Tài chính/Kế toán $ightarrow$ CFO $ightarrow$ CEO:** Thẩm định và phê duyệt tuần tự đối với các hồ sơ, tờ trình có phát sinh yếu tố tài chính.
+- **Tài chính/Kế toán $
+ightarrow$ CFO $
+ightarrow$ CEO:** Thẩm định và phê duyệt tuần tự đối với các hồ sơ, tờ trình có phát sinh yếu tố tài chính.
 - **Người được ủy quyền:** Tiếp nhận xử lý thay khi người có thẩm quyền vắng mặt.
 - **Văn thư / Lưu trữ nội bộ:** Tiếp nhận văn bản đã ký duyệt để đóng dấu và lưu trữ bản cứng.
 
@@ -37,7 +45,12 @@ Tài liệu phân tích chi tiết 3 quy trình nghiệp vụ hiện trạng t�
 ### 2.1. Tổng quan luồng hoạt động
 - **Điểm bắt đầu:** Nhân viên phát sinh nhu cầu hỗ trợ từ phòng ban khác.
 - **Điểm kết thúc:** Người xử lý phản hồi kết quả lại cho người gửi.
-- **Luồng thực hiện:** Phát sinh nhu cầu $ightarrow$ Tự đánh giá mức ưu tiên $ightarrow$ Nhắn tin riêng (1-1) qua chat/email cho người quen ở phòng ban khác $ightarrow$ Người nhận tự xử lý $ightarrow$ Phản hồi kết quả qua tin nhắn riêng $ightarrow$ Người gửi nhận kết quả và phản hồi cảm nhận qua chat.
+- **Luồng thực hiện:** Phát sinh nhu cầu $
+ightarrow$ Tự đánh giá mức ưu tiên $
+ightarrow$ Nhắn tin riêng (1-1) qua chat/email cho người quen ở phòng ban khác $
+ightarrow$ Người nhận tự xử lý $
+ightarrow$ Phản hồi kết quả qua tin nhắn riêng $
+ightarrow$ Người gửi nhận kết quả và phản hồi cảm nhận qua chat.
 
 ### 2.2. Vai trò & Trách nhiệm (Actors)
 - **Người gửi yêu cầu:** Nhân viên bất kỳ tự ước lượng mức độ ưu tiên và chủ động tìm người quen ở bộ phận liên quan để nhắn tin nhờ hỗ trợ, không thông qua đầu mối điều phối.
@@ -60,8 +73,18 @@ Tài liệu phân tích chi tiết 3 quy trình nghiệp vụ hiện trạng t�
 ## 3. Quy trình Quản lý và Khai thác Tài liệu (As-Is)
 
 ### 3.1. Tổng quan luồng hoạt động
-- **Luồng lưu trữ:** Tiếp nhận tài liệu $ightarrow$ Kiểm tra tính đầy đủ $ightarrow$ Gắn nhãn vật lý $ightarrow$ Phân loại/gom nhóm $ightarrow$ Lưu trữ vào kho $ightarrow$ Ghi nhận vào sổ giấy/Excel.
-- **Luồng tìm kiếm & mượn trả:** Tra cứu thông tin trên sổ/Excel $ightarrow$ Xác định vị trí vật lý $ightarrow$ Tìm lấy tài liệu tại kho $ightarrow$ Ghi sổ theo dõi mượn $ightarrow$ Sử dụng $ightarrow$ Hoàn trả kho và ghi nhận đã trả.
+- **Luồng lưu trữ:** Tiếp nhận tài liệu $
+ightarrow$ Kiểm tra tính đầy đủ $
+ightarrow$ Gắn nhãn vật lý $
+ightarrow$ Phân loại/gom nhóm $
+ightarrow$ Lưu trữ vào kho $
+ightarrow$ Ghi nhận vào sổ giấy/Excel.
+- **Luồng tìm kiếm & mượn trả:** Tra cứu thông tin trên sổ/Excel $
+ightarrow$ Xác định vị trí vật lý $
+ightarrow$ Tìm lấy tài liệu tại kho $
+ightarrow$ Ghi sổ theo dõi mượn $
+ightarrow$ Sử dụng $
+ightarrow$ Hoàn trả kho và ghi nhận đã trả.
 
 ### 3.2. Vai trò & Trách nhiệm (Actors)
 - **Bên nộp tài liệu (Bộ phận/CBNV):** Bàn giao hồ sơ phát sinh cho Văn thư lưu trữ và bổ sung nếu thiếu.
